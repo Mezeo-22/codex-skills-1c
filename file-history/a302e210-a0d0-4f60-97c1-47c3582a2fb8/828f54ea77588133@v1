@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "PowerShell(Get-ChildItem \"$env:USERPROFILE\\\\.claude\" -ErrorAction SilentlyContinue | Select-Object Name, PSIsContainer)",
+      "PowerShell($tmpDir = \"$env:TEMP\\\\claude-code-skills-1c\"; if \\(Test-Path $tmpDir\\) { Remove-Item $tmpDir -Recurse -Force }; git clone https://github.com/Desko77/claude-code-skills-1c.git $tmpDir 2>&1; Write-Host \"Exit: $LASTEXITCODE\")"
+    ]
+  }
+}

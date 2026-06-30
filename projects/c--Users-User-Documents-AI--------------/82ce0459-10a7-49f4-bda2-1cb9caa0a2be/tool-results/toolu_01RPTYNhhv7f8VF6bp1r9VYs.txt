@@ -1,0 +1,133 @@
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-118-		ПараметрыДляОплатыДолями.ЭтоОплатаДолями = Ложь;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-119-		Если ПараметрыДляОплатыДолями.Свойство("ФормаПредупрежденияПодтверждена") Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-120-			ПараметрыДляОплатыДолями.Удалить("ФормаПредупрежденияПодтверждена");
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-121-		КонецЕсли;                                   
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-122-		
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:123:		ЭтаФорма.Объект.ОжидаетсяОплатаДолями = Ложь;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-124-		УдалитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-125-		ЭтаФорма.АдресДанныхДляОплатыДолями = ПоместитьВоВременноеХранилище(ПараметрыДляОплатыДолями, ЭтаФорма.УникальныйИдентификатор);		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-126-		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-127-		//ВыполнитьПО04ОтложитьЧек();  
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-128-		ДолямиЛогированиеЗаписиИЗакрытияЧекаПоСтатусу();
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-187-		//ПредЗнач_ПередаватьТаблицуОплат = ПередаватьТаблицуОплат;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-188-		//ПередаватьТаблицуОплат = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-189-		//ОплатитьТовары("ФормаСложнойОплаты", ПризнакОплатыПлатежнойКартой, ПризнакОплатыПлатежнойСистемой, ПризнакПечати);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-190-		//ОбработатьДействие(Команда.Имя);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-191-		//++ЗВЭ
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:192:		долями_ДействиеПробитьЧек("ПробитьЧек", Неопределено, Ложь, БыстраяПродажа, Истина);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-193-		//--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-194-		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-195-		ПараметрыДляОплатыДолями = Новый Структура("ЭтоОплатаДолями, СсылкаНаОтложенныйЧек", Ложь, Неопределено);	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-196-		УдалитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-197-		ЭтаФорма.АдресДанныхДляОплатыДолями = ПоместитьВоВременноеХранилище(ПараметрыДляОплатыДолями, ЭтаФорма.УникальныйИдентификатор);
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-214-		//НоваяОплата.Сумма 	  = СуммаКОплате;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-215-		//				
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-216-		//ПредЗнач_ПередаватьТаблицуОплат = ПередаватьТаблицуОплат;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-217-		//ПередаватьТаблицуОплат = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-218-		//
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:219:		//ЭтаФорма.Объект.ОжидаетсяОплатаДолями = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-220-		//
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-221-		//ОплатитьТовары("ФормаСложнойОплаты", ПризнакОплатыПлатежнойКартой, ПризнакОплатыПлатежнойСистемой, ПризнакПечати);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-222-		//++ЗВЭ
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-223-		СистемаНеБлокирована   = НЕ Параметр_Блокировка;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-224-		БыстраяПродажа         = СистемаНеБлокирована И Параметр_РежимАРМ="БыстраяПродажа";
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:225:		долями_ДействиеПробитьЧек("ПробитьЧек", Неопределено, Ложь, БыстраяПродажа, Истина);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-226-		//--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-227-		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-228-		ПараметрыДляОплатыДолями = Новый Структура("ЭтоОплатаДолями, СсылкаНаОтложенныйЧек", Ложь, Неопределено);	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-229-		УдалитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-230-		ЭтаФорма.АдресДанныхДляОплатыДолями = ПоместитьВоВременноеХранилище(ПараметрыДляОплатыДолями, ЭтаФорма.УникальныйИдентификатор);
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-298-	ОбъектЧекККМ = Объект.ДокументЗаказа.ПолучитьОбъект();
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-299-	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-300-	ПараметрыДляОплатыДолями = ПолучитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями); 
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-301-	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-302-	Если ПараметрыДляОплатыДолями.ЭтоОплатаДолями И НЕ Объект.ДокументЗаказа.ОжидаетсяОплатаДолями Тогда
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:303:		ОбъектЧекККМ.ОжидаетсяОплатаДолями = ПараметрыДляОплатыДолями.ЭтоОплатаДолями;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-304-		ОбъектЧекККМ.Записать(РежимЗаписиДокумента.Запись);       
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-305-	КонецЕсли;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-306-	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-307-	Если ПараметрыДляОплатыДолями.ЭтоОплатаДолями Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-308-		ДокументОбъект = ДанныеФормыВЗначение(ДокументОбъектЧекККМ, Тип("ДокументОбъект.ЧекККМ"));
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-309-		ДокументОбъект.РежимРМК = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-310- 		//ДокументОбъект.ОбменДанными.Загрузка = Истина;
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:311:		ДокументОбъект.ОжидаетсяОплатаДолями = ПараметрыДляОплатыДолями.ЭтоОплатаДолями;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-312-		ДокументОбъект.Записать();
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-313-		//ЭтотОбъект[ЧекККМВОбработке] = ДокументОбъект.Ссылка;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-314-		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-315-		ЗначениеВДанныеФормы(ДокументОбъект, ДокументОбъектЧекККМ);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-316-
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-378-	НовыйЭлемент.Шрифт = ОбщегоНазначенияВызовСервера.ШрифтСтиля("АРМШрифтКнопки"); 
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-379-	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-380-КонецПроцедуры
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-381-
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-382-&НаКлиенте
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:383:Процедура долями_ДействиеПробитьЧек(Действие, ДопПараметр, Отказ, БыстраяПродажа, ОплатаДолями, Оповещение = Неопределено)
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-384-	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-385-	Если ОтменитьОплатуПК Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-386-		ОбработчикОповещения = Новый ОписаниеОповещения("ОповещениеОткрытьФормуПростойОплаты", ЭтотОбъект);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-387-		ВывестиПредупреждениеОбОтменеОплаты(ОбработчикОповещения);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-388-		Возврат;
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-495-			Объект.Организация = ТабличноеПолеЧеков[0].Организация;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-496-			Объект.КассаККМ = ТабличноеПолеЧеков[0].КассаККМ;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-497-			ДокументОбъектЧекККМ.Организация = ТабличноеПолеЧеков[0].Организация;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-498-			ДокументОбъектЧекККМ.КассаККМ = ТабличноеПолеЧеков[0].КассаККМ;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-499-			
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:500:			ДокументОбъектЧекККМ.ОжидаетсяОплатаДолями = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-501-			
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-502-			// Открываем форму оплаты
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-503-			ПараметрыОткрытия = Новый Структура;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-504-			ПараметрыОткрытия.Вставить("ИтогПоОрганизации", Объект.Товары.Итог("СуммаВсего"));
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-505-			ПараметрыОткрытия.Вставить("ВидОперации"      , Объект.ВидОперации);
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-104-		ПараметрыДляОплатыДолями.ЭтоОплатаДолями = Ложь;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-105-		Если ПараметрыДляОплатыДолями.Свойство("ФормаПредупрежденияПодтверждена") Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-106-			ПараметрыДляОплатыДолями.Удалить("ФормаПредупрежденияПодтверждена");
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-107-		КонецЕсли;                                   
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-108-		
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl:109:		ЭтаФорма.Объект.ОжидаетсяОплатаДолями = Ложь;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-110-		УдалитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-111-		ЭтаФорма.АдресДанныхДляОплатыДолями = ПоместитьВоВременноеХранилище(ПараметрыДляОплатыДолями, ЭтаФорма.УникальныйИдентификатор);		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-112-		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-113-		ВыполнитьПО04ОтложитьЧек();  
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-114-		
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-191-		НоваяОплата.Сумма 	  = СуммаКОплате;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-192-						
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-193-		ПредЗнач_ПередаватьТаблицуОплат = ПередаватьТаблицуОплат;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-194-		ПередаватьТаблицуОплат = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-195-		
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl:196:		ЭтаФорма.Объект.ОжидаетсяОплатаДолями = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-197-		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-198-		ОплатитьТовары("ФормаСложнойОплаты", ПризнакОплатыПлатежнойКартой, ПризнакОплатыПлатежнойСистемой, ПризнакПечати);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-199-		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-200-		ПараметрыДляОплатыДолями = Новый Структура("ЭтоОплатаДолями, СсылкаНаОтложенныйЧек", Ложь, Неопределено);	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-201-		УдалитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями);
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-273-КонецПроцедуры
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-274-
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-275-&НаСервере
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-276-&Перед("СоздатьНовыйНабор")
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-277-Процедура ДолямиСоздатьНовыйНабор(ОчиститьДокументОбработки, ОчисткаАвтосохраненныхДанных)
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl:278:	Объект.ОжидаетсяОплатаДолями = Ложь;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-279-КонецПроцедуры
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-280-
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-281-&НаСервере
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-282-&Перед("ЛогированиеЗаписиИЗакрытияЧекаПоСтатусу")
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-283-Процедура ДолямиЛогированиеЗаписиИЗакрытияЧекаПоСтатусу(СтатусЧекаККМ, ЧекККМ) //вызывается только из ЗаписатьИЗакрытьЧекПоСтатусу
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-285-	ОбъектЧекККМ = ЧекККМ.ПолучитьОбъект();
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-286-	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-287-	ПараметрыДляОплатыДолями = ПолучитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями); 
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-288-	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-289-	Если ПараметрыДляОплатыДолями.ЭтоОплатаДолями И НЕ ЧекККМ.ОжидаетсяОплатаДолями Тогда
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl:290:		ОбъектЧекККМ.ОжидаетсяОплатаДолями = ПараметрыДляОплатыДолями.ЭтоОплатаДолями;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-291-		ОбъектЧекККМ.Записать(РежимЗаписиДокумента.Запись);       
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-292-	КонецЕсли;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-293-	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-294-	Если ПараметрыДляОплатыДолями.ЭтоОплатаДолями Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-295-		ПараметрыДляОплатыДолями.СсылкаНаОтложенныйЧек = ОбъектЧекККМ.Ссылка;

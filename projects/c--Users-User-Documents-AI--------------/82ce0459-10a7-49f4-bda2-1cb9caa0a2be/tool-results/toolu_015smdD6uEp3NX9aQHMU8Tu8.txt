@@ -1,0 +1,206 @@
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ.xml-37-		<ChildObjects>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ.xml-38-			<Attribute uuid="b4a90824-76df-451d-8aef-41b1ee128b5a">
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ.xml-39-				<Properties>
+ДолямиСервис\Documents\ЧекККМ.xml:40:					<Name>ОжидаетсяОплатаДолями</Name>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ.xml-41-					<Synonym>
+ДолямиСервис\Documents\ЧекККМ.xml-42-						<v8:item>
+ДолямиСервис\Documents\ЧекККМ.xml-43-							<v8:lang>ru</v8:lang>
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ.xml-76-			</Attribute>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ.xml-77-			<Attribute uuid="31ae0487-814f-4bb9-87d1-899fe8500ec0">
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ.xml-78-				<Properties>
+ДолямиСервис\Documents\ЧекККМ.xml:79:					<Name>ПровестиБезЗапросовСервисаДолями</Name>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ.xml-80-					<Synonym>
+ДолямиСервис\Documents\ЧекККМ.xml-81-						<v8:item>
+ДолямиСервис\Documents\ЧекККМ.xml-82-							<v8:lang>ru</v8:lang>
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl-6-	СтраницаДополнительныеПараметры.Заголовок = "Служебные параметры";
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl-7-	СтраницаДополнительныеПараметры.Вид = ВидГруппыФормы.Страница;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl-8-	
+ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl:9:	НовыйЭлемент = Элементы.Добавить("ПровестиБезЗапросовСервисаДолями", Тип("ПолеФормы"),СтраницаДополнительныеПараметры);
+ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl:10:	НовыйЭлемент.ПутьКДанным = "Объект." + "ПровестиБезЗапросовСервисаДолями";
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl-11-	НовыйЭлемент.Вид = ВидПоляФормы.ПолеФлажка;     
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl-12-	
+ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl:13:	НовыйЭлемент = Элементы.Добавить("ОжидаетсяОплатаДолями", Тип("ПолеФормы"),СтраницаДополнительныеПараметры);
+ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl:14:	НовыйЭлемент.ПутьКДанным = "Объект." + "ОжидаетсяОплатаДолями";
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl-15-	НовыйЭлемент.Вид = ВидПоляФормы.ПолеФлажка;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl-16-
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Forms\ФормаДокумента\Ext\Form\Module.bsl-17-	НовыйЭлемент = Элементы.Добавить("ВыгруженВСервисДолями", Тип("ПолеФормы"),СтраницаДополнительныеПараметры);
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-25-		ВызватьИсключение ТекстСообщения;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-26-	КонецЕсли;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-27-	
+ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl:28:	Если ЕстьОплатаДолями И НЕ ЭтотОбъект.ОжидаетсяОплатаДолями Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-29-		ТекстСообщения = "Отсутствует признак оплаты через сервис <Долями>. Проведение невозможно.";
+ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-30-		ОбщегоНазначения.СообщитьПользователю(ТекстСообщения + ": " + Строка(ЭтотОбъект), ЭтотОбъект);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-31-		ВызватьИсключение ТекстСообщения;
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-40-		Перейти ~КонецПроведенияПоСервисуДолями;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-41-	ИначеЕсли ЭтотОбъект.СтатусЧекаККМ = Перечисления.СтатусыЧековККМ.Архивный 	Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-42-		Перейти ~КонецПроведенияПоСервисуДолями;
+ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl:43:	ИначеЕсли  ЭтотОбъект.ПровестиБезЗапросовСервисаДолями Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-44-		Перейти ~КонецПроведенияПоСервисуДолями;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-45-	КонецЕсли;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ЧекККМ\Ext\ObjectModule.bsl-46-	
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ор_Заказ.xml-33-		<ChildObjects>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ор_Заказ.xml-34-			<Attribute uuid="244d27f7-0847-42a8-9024-14979605631d">
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ор_Заказ.xml-35-				<Properties>
+ДолямиСервис\Documents\ор_Заказ.xml:36:					<Name>ОжидаетсяОплатаДолями</Name>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\Documents\ор_Заказ.xml-37-					<Synonym>
+ДолямиСервис\Documents\ор_Заказ.xml-38-						<v8:item>
+ДолямиСервис\Documents\ор_Заказ.xml-39-							<v8:lang>ru</v8:lang>
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим.xml-20-		<ChildObjects>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим.xml-21-			<Attribute uuid="45b4cac0-f376-44de-b278-b67eb45a98be">
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим.xml-22-				<Properties>
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим.xml:23:					<Name>ОжидаетсяОплатаДолями</Name>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим.xml-24-					<Synonym>
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим.xml-25-						<v8:item>
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим.xml-26-							<v8:lang>ru</v8:lang>
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-95-		<Metadata name="DataProcessor.ОбработкаОбслуживанияДолями.ManagerModule" id="a26d9cc6-0b64-4c71-be01-863880e4a785.2" configVersion="92303b2b5deb84690179a6028c25760471dc88a9"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-96-		<Metadata name="DataProcessor.ОбработкаОбслуживанияДолями.ObjectModule" id="a26d9cc6-0b64-4c71-be01-863880e4a785.0" configVersion="6cc325a9bcacb6082ae36dfa9f13cbad53899e3b"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-97-		<Metadata name="DataProcessor.РМКУправляемыйРежим" id="1884e03f-c006-4911-b10f-dfe316e0b3c5" configVersion="ec40bde75f3a54c97c82b36b1776e68a0aed8741">
+ДолямиСервис\ConfigDumpInfo.xml:98:			<Metadata name="DataProcessor.РМКУправляемыйРежим.Attribute.ОжидаетсяОплатаДолями" id="45b4cac0-f376-44de-b278-b67eb45a98be"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-99-		</Metadata>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-100-		<Metadata name="DataProcessor.РМКУправляемыйРежим.Form.Форма" id="70adfd14-a21e-4919-88d6-70535ae4c1ac" configVersion="c21fb1092a9bef423717f696dafdbf7ef142a7e6"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-101-		<Metadata name="DataProcessor.РМКУправляемыйРежим.Form.Форма.Form" id="70adfd14-a21e-4919-88d6-70535ae4c1ac.0" configVersion="e6e97844b26b537a583eb56a0f21caa1f912903b"/>
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-113-		<Metadata name="DataProcessor.СервисДолями.Form.Форма.Form" id="2a84a034-3bdf-4214-91ff-3c6a18bbfa45.0" configVersion="f5918384b0d18f99a53b96b91ea5e4645825415a"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-114-		<Metadata name="DataProcessor.СервисДолями.ObjectModule" id="df1aacaf-af4c-4eb1-9b53-9352b364a9d3.0" configVersion="d10bee6c98ea0f4a192d7eab63d38ef579248b7b"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-115-		<Metadata name="DataProcessor.ор_АРМКассираУправляемыйРежим" id="4dec022c-6acf-4f93-ae1f-e85d4360a400" configVersion="5db7da5747811399bb64db6e76773362fd1060e2">
+ДолямиСервис\ConfigDumpInfo.xml:116:			<Metadata name="DataProcessor.ор_АРМКассираУправляемыйРежим.Attribute.ОжидаетсяОплатаДолями" id="a73d5aad-b26c-465b-9f30-deeadb4ffd2d"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-117-		</Metadata>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-118-		<Metadata name="DataProcessor.ор_АРМКассираУправляемыйРежим.Form.ОплатаЧека" id="c0be09e2-42f4-4aa8-bb5c-53d322210b41" configVersion="ce5a1b3170eb4fb9c2a83cb04c5bc7bad36e572d"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-119-		<Metadata name="DataProcessor.ор_АРМКассираУправляемыйРежим.Form.ОплатаЧека.Form" id="c0be09e2-42f4-4aa8-bb5c-53d322210b41.0" configVersion="63af627b2cfdfe4802edf7f7b13d480fd3d95c0e"/>
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-152-		<Metadata name="Document.ЗаказСервисаДолями.Form.ФормаСписка" id="5ee9a26f-da38-48bc-852a-bd855caa209a" configVersion="5213cbc06c7968c72eb5f7b96c1318e206912af9"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-153-		<Metadata name="Document.ЗаказСервисаДолями.Form.ФормаСписка.Form" id="5ee9a26f-da38-48bc-852a-bd855caa209a.0" configVersion="a36b73262887f0d766cf36fafcdd8f79f84ea30d"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-154-		<Metadata name="Document.ЧекККМ" id="0cfe7c76-2179-4cf0-8290-ed2bb8e19c4f" configVersion="f8abdaf865eb5c9e7aba20b945ebdc56fa451436">
+ДолямиСервис\ConfigDumpInfo.xml:155:			<Metadata name="Document.ЧекККМ.Attribute.ПровестиБезЗапросовСервисаДолями" id="31ae0487-814f-4bb9-87d1-899fe8500ec0"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-156-			<Metadata name="Document.ЧекККМ.Attribute.ВыгруженВСервисДолями" id="4e98e542-6876-43a9-9167-665380080a60"/>
+ДолямиСервис\ConfigDumpInfo.xml:157:			<Metadata name="Document.ЧекККМ.Attribute.ОжидаетсяОплатаДолями" id="b4a90824-76df-451d-8aef-41b1ee128b5a"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-158-		</Metadata>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-159-		<Metadata name="Document.ЧекККМ.Form.ФормаДокумента" id="0f198618-1e53-4492-8702-5134e90e5dd4" configVersion="28966765502d6048c3c10c8765d8ae366ef88c1c"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-160-		<Metadata name="Document.ЧекККМ.Form.ФормаДокумента.Form" id="0f198618-1e53-4492-8702-5134e90e5dd4.0" configVersion="bbd57d8b9f1971606c16f1fa8320dde0d3998d3e"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-161-		<Metadata name="Document.ЧекККМ.ObjectModule" id="0cfe7c76-2179-4cf0-8290-ed2bb8e19c4f.0" configVersion="fd3f1149ce331538ee644cd914e429d8ab3100c3"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-162-		<Metadata name="Document.ор_Заказ" id="d1df8a1c-cd31-44dd-b267-4856432a5ea9" configVersion="4cc7a039e527ebc1072e4b81b5321ef02d98f88e">
+ДолямиСервис\ConfigDumpInfo.xml:163:			<Metadata name="Document.ор_Заказ.Attribute.ОжидаетсяОплатаДолями" id="244d27f7-0847-42a8-9024-14979605631d"/>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-164-		</Metadata>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-165-		<Metadata name="Enum.СтавкиНДС" id="68452390-0cc0-4c04-a622-ac944e5dc70d" configVersion="d657e1d32b3984147018023e0e0417f840b3a73d">
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\ConfigDumpInfo.xml-166-			<Metadata name="Enum.СтавкиНДС.EnumValue.НДС18" id="23390989-ab75-44d2-8093-547d92b94463"/>
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-77-		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-78-	ПараметрыДляОплатыДолями = ПолучитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-79-	
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl:80:	Если РезультатОткрытияФормы = Неопределено И НЕ ПараметрыДляОплатыДолями.Свойство("ФормаПредупрежденияПодтверждена") И НЕ Объект.ОжидаетсяОплатаДолями Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-81-		ОбработчикОповещения = Новый ОписаниеОповещения("ОповещениеВыполнитьОплатуСервисомДолями", ЭтотОбъект, ДополнительныеПараметры);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-82-		РежимОткрытияФормы = РежимОткрытияОкнаФормы.БлокироватьВесьИнтерфейс;         
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-83-		ПараметрыФормы = Новый Структура;
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-106-			ПараметрыДляОплатыДолями.Удалить("ФормаПредупрежденияПодтверждена");
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-107-		КонецЕсли;                                   
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-108-		
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl:109:		ЭтаФорма.Объект.ОжидаетсяОплатаДолями = Ложь;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-110-		УдалитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-111-		ЭтаФорма.АдресДанныхДляОплатыДолями = ПоместитьВоВременноеХранилище(ПараметрыДляОплатыДолями, ЭтаФорма.УникальныйИдентификатор);		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-112-		
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-193-		ПредЗнач_ПередаватьТаблицуОплат = ПередаватьТаблицуОплат;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-194-		ПередаватьТаблицуОплат = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-195-		
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl:196:		ЭтаФорма.Объект.ОжидаетсяОплатаДолями = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-197-		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-198-		ОплатитьТовары("ФормаСложнойОплаты", ПризнакОплатыПлатежнойКартой, ПризнакОплатыПлатежнойСистемой, ПризнакПечати);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-199-		
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-275-&НаСервере
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-276-&Перед("СоздатьНовыйНабор")
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-277-Процедура ДолямиСоздатьНовыйНабор(ОчиститьДокументОбработки, ОчисткаАвтосохраненныхДанных)
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl:278:	Объект.ОжидаетсяОплатаДолями = Ложь;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-279-КонецПроцедуры
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-280-
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-281-&НаСервере
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-286-	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-287-	ПараметрыДляОплатыДолями = ПолучитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями); 
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-288-	
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl:289:	Если ПараметрыДляОплатыДолями.ЭтоОплатаДолями И НЕ ЧекККМ.ОжидаетсяОплатаДолями Тогда
+ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl:290:		ОбъектЧекККМ.ОжидаетсяОплатаДолями = ПараметрыДляОплатыДолями.ЭтоОплатаДолями;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-291-		ОбъектЧекККМ.Записать(РежимЗаписиДокумента.Запись);       
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-292-	КонецЕсли;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\РМКУправляемыйРежим\Forms\Форма\Ext\Form\Module.bsl-293-	
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим.xml-20-		<ChildObjects>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим.xml-21-			<Attribute uuid="a73d5aad-b26c-465b-9f30-deeadb4ffd2d">
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим.xml-22-				<Properties>
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим.xml:23:					<Name>ОжидаетсяОплатаДолями</Name>
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим.xml-24-					<Synonym>
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим.xml-25-						<v8:item>
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим.xml-26-							<v8:lang>ru</v8:lang>
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-91-	//--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-92-	ПараметрыДляОплатыДолями = ПолучитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-93-	
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:94:	Если РезультатОткрытияФормы = Неопределено И НЕ ПараметрыДляОплатыДолями.Свойство("ФормаПредупрежденияПодтверждена") И НЕ Объект.ОжидаетсяОплатаДолями Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-95-		ОбработчикОповещения = Новый ОписаниеОповещения("ОповещениеВыполнитьОплатуСервисомДолями", ЭтотОбъект, ДополнительныеПараметры);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-96-		РежимОткрытияФормы = РежимОткрытияОкнаФормы.БлокироватьВесьИнтерфейс;         
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-97-		ПараметрыФормы = Новый Структура;
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-120-			ПараметрыДляОплатыДолями.Удалить("ФормаПредупрежденияПодтверждена");
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-121-		КонецЕсли;                                   
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-122-		
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:123:		ЭтаФорма.Объект.ОжидаетсяОплатаДолями = Ложь;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-124-		УдалитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-125-		ЭтаФорма.АдресДанныхДляОплатыДолями = ПоместитьВоВременноеХранилище(ПараметрыДляОплатыДолями, ЭтаФорма.УникальныйИдентификатор);		
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-126-		
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-216-		//ПредЗнач_ПередаватьТаблицуОплат = ПередаватьТаблицуОплат;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-217-		//ПередаватьТаблицуОплат = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-218-		//
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:219:		//ЭтаФорма.Объект.ОжидаетсяОплатаДолями = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-220-		//
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-221-		//ОплатитьТовары("ФормаСложнойОплаты", ПризнакОплатыПлатежнойКартой, ПризнакОплатыПлатежнойСистемой, ПризнакПечати);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-222-		//++ЗВЭ
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-299-	
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-300-	ПараметрыДляОплатыДолями = ПолучитьИзВременногоХранилища(ЭтаФорма.АдресДанныхДляОплатыДолями); 
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-301-	
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:302:	Если ПараметрыДляОплатыДолями.ЭтоОплатаДолями И НЕ Объект.ДокументЗаказа.ОжидаетсяОплатаДолями Тогда
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:303:		ОбъектЧекККМ.ОжидаетсяОплатаДолями = ПараметрыДляОплатыДолями.ЭтоОплатаДолями;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-304-		ОбъектЧекККМ.Записать(РежимЗаписиДокумента.Запись);       
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-305-	КонецЕсли;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-306-	
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-308-		ДокументОбъект = ДанныеФормыВЗначение(ДокументОбъектЧекККМ, Тип("ДокументОбъект.ЧекККМ"));
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-309-		ДокументОбъект.РежимРМК = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-310- 		//ДокументОбъект.ОбменДанными.Загрузка = Истина;
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:311:		ДокументОбъект.ОжидаетсяОплатаДолями = ПараметрыДляОплатыДолями.ЭтоОплатаДолями;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-312-		ДокументОбъект.Записать();
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-313-		//ЭтотОбъект[ЧекККМВОбработке] = ДокументОбъект.Ссылка;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-314-		
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-497-			ДокументОбъектЧекККМ.Организация = ТабличноеПолеЧеков[0].Организация;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-498-			ДокументОбъектЧекККМ.КассаККМ = ТабличноеПолеЧеков[0].КассаККМ;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-499-			
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:500:			ДокументОбъектЧекККМ.ОжидаетсяОплатаДолями = Истина;
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-501-			
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-502-			// Открываем форму оплаты
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-503-			ПараметрыОткрытия = Новый Структура;
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-646-&После("ОбработатьДействиеРедактироватьЗаказСервер")
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-647-Процедура ДолямиОбработатьДействиеРедактироватьЗаказСервер(ОбновитьСтатусыСерий)
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-648-	// Вставить содержимое метода.
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:649:	Если Параметр_ТекущаяСтрокаЗаказы.ОжидаетсяОплатаДолями Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-650-		НайденныйЧек = НайтиЧек(Параметр_ТекущаяСтрокаЗаказы);
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-651-		Если НЕ НайденныйЧек = Неопределено Тогда
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-652-			ЗначениеВДанныеФормы(НайденныйЧек.ПолучитьОбъект(), ДокументОбъектЧекККМ);
+--
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-678-	ДокументЧекККМ = Документы.ЧекККМ.СоздатьДокумент();
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-679-	#КонецУдаления
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-680-	#Вставка
+ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl:681:	Если ДокументЗаказОбъект.ОжидаетсяОплатаДолями И ЗначениеЗаполнено(ДокументОбъектЧекККМ.Ссылка) 
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-682-		И НЕ ДокументОбъектЧекККМ.СтатусЧекаККМ = Перечисления.СтатусыЧековККМ.Пробитый 
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-683-		И НЕ ЗначениеЗаполнено(ДокументОбъектЧекККМ.Ссылка.СтатусЧекаККМ) Тогда //++ Логика КАР 23521 ошибочно загружал данные уже оплаченного чека Долями при отгрузке
+C:\Users\User\Documents\AI\Оптика Долями\ДолямиСервис\DataProcessors\ор_АРМКассираУправляемыйРежим\Forms\ОсновнаяФорма\Ext\Form\Module.bsl-684-		ДокументЧекККМ = ДанныеФормыВЗначение(ДокументОбъектЧекККМ, Тип("ДокументОбъект.ЧекККМ"));
